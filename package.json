@@ -1,0 +1,17 @@
+{
+  "name": "better-daily-notes",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node esbuild.config.mjs --watch",
+    "build": "tsc --noEmit && node esbuild.config.mjs",
+    "test": "npm run build && node --test"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "moment": "^2.31.0",
+    "obsidian": "^1.16.0",
+    "typescript": "^7.1.2"
+  }
+}
