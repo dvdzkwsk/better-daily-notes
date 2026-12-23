@@ -23,7 +23,7 @@ interface AppWithInternalPlugins extends App {
   };
 }
 
-export default class BetterDailyNotesPlugin extends Plugin {
+export default class DailyNotesPlusPlugin extends Plugin {
   onload() {
     this.addCommand({
       id: "open-yesterday",
@@ -57,8 +57,8 @@ export default class BetterDailyNotesPlugin extends Plugin {
       // Same mode that the core "Open today's daily note" command uses.
       await this.app.workspace.getLeaf(false).openFile(file, { state: { mode: "source" } });
     } catch (error) {
-      console.error("Better Daily Notes:", error);
-      new Notice("Better Daily Notes couldn't open the daily note. See the console for details.");
+      console.error("Daily Notes Plus:", error);
+      new Notice("Daily Notes Plus couldn't open the daily note. See the console for details.");
     }
   }
 }

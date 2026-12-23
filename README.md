@@ -1,4 +1,4 @@
-# Better Daily Notes
+# Daily Notes Plus
 
 An Obsidian plugin that builds on the core Daily notes plugin.
 
@@ -19,4 +19,4 @@ This project uses [pnpm](https://pnpm.io) for dependencies and [bun](https://bun
 - `bun run dev` rebuilds `main.js` on change.
 - `bun run test` type-checks, builds, and runs the tests.
 
-To install it in a vault, copy `main.js` and `manifest.json` to `<vault>/.obsidian/plugins/better-daily-notes/`, then turn it on in Settings → Community plugins.
+To install it in a vault, copy `main.js` and `manifest.json` to `<vault>/.obsidian/plugins/daily-notes-plus/`, then turn it on in Settings → Community plugins.

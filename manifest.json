@@ -1,6 +1,6 @@
 {
-  "id": "better-daily-notes",
-  "name": "Better Daily Notes",
+  "id": "daily-notes-plus",
+  "name": "Daily Notes Plus",
   "version": "0.1.0",
   "minAppVersion": "1.15.1",
   "description": "Open yesterday's and tomorrow's daily notes.",
