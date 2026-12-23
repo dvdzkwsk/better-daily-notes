@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 import { readFileSync } from "node:fs";
-import { test } from "node:test";
+import { test } from "bun:test";
 
 const moment = createRequire(import.meta.url)("moment");
 

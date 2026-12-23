@@ -3,10 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@12.11.2",
   "scripts": {
-    "dev": "node esbuild.config.mjs --watch",
-    "build": "tsc --noEmit && node esbuild.config.mjs",
-    "test": "npm run build && node --test"
+    "dev": "bun esbuild.config.mjs --watch",
+    "build": "tsc --noEmit && bun esbuild.config.mjs",
+    "test": "bun run build && bun test"
   },
   "devDependencies": {
     "esbuild": "^0.28.2",

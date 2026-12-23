@@ -13,8 +13,10 @@ Obsidian fills in `{{date}}` and `{{time}}` in templates with the moment of crea
 
 ## Development
 
-- `npm install` installs dependencies.
-- `npm run dev` rebuilds `main.js` on change.
-- `npm test` type-checks, builds, and runs the tests.
+This project uses [pnpm](https://pnpm.io) for dependencies and [bun](https://bun.sh) for scripts.
+
+- `pnpm install` installs dependencies.
+- `bun run dev` rebuilds `main.js` on change.
+- `bun run test` type-checks, builds, and runs the tests.
 
 To install it in a vault, copy `main.js` and `manifest.json` to `<vault>/.obsidian/plugins/better-daily-notes/`, then turn it on in Settings → Community plugins.
